@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Haxu Beauty House – Spa chăm sóc da Quận 7</title>
+<meta name="description" content="Haxu Beauty House – chăm sóc da khoa học, cá nhân hóa liệu trình tại Quận 7. Facial, trị mụn, peel da, triệt lông, gội đầu dưỡng sinh. Hotline 076 499 9797.">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: tender, quiet luxury – a skin clinic that listens before it treats
+   IDEA: the spa's own reception wall – cream plaster, wine-red bench, gold monogram
+   PICTURE: the real reception photo, framed in an arched niche like the spa's wall
+   COLOUR/TYPE: wine #7A1F35 dominant, cream #F5EEE6 ground, gold #B08A57 accent; Cormorant Garamond + Be Vietnam Pro
+   LAYOUT: arched hero, wine promo band, services grid, reviews, contact with map */
+:root{--wine:#7A1F35;--wine-d:#5C1528;--cream:#F5EEE6;--paper:#FBF8F4;--gold:#B08A57;--ink:#2B1D20;--muted:#6E5F62;--line:#E6DACE}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(40px,6vw,68px)}
+h2{font-size:clamp(32px,4.2vw,48px);color:var(--wine)}
+h3{font-size:26px}
+p{margin:0 0 14px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(56px,8vw,104px) 0}
+.kicker{font-size:15px;color:var(--gold);font-weight:500;margin-bottom:10px}
+.lead{font-size:18px;color:var(--muted);max-width:60ch}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid var(--wine);transition:.2s}
+.btn.fill{background:var(--wine);color:#fff}
+.btn.fill:hover{background:var(--wine-d)}
+.btn.ghost{color:var(--wine)}
+.btn.ghost:hover{background:var(--wine);color:#fff}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(251,248,244,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:20px;height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:34px;width:auto}
+.brand b{display:block;font-family:"Cormorant Garamond",serif;font-size:22px;font-weight:600;letter-spacing:.12em;color:#9C7650;line-height:1}
+.brand small{display:block;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:#9C7650}
+.links{display:flex;gap:22px;margin-left:auto;font-size:15px}
+.links a{text-decoration:none;color:var(--muted)}
+.links a:hover{color:var(--wine)}
+.lang{border:1px solid var(--line);background:none;border-radius:999px;height:36px;padding:0 12px;font:500 13px "Be Vietnam Pro";color:var(--wine);cursor:pointer}
+.hcta{display:flex;gap:8px}
+.nav .btn{min-height:42px;padding:0 16px}
+.btn.ghost{background:var(--paper)}
+
+/* hero */
+.hero{background:var(--cream);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,72px);align-items:center;padding-top:clamp(40px,6vw,80px);padding-bottom:clamp(40px,6vw,80px)}
+.hero-logo{width:clamp(130px,14vw,170px);height:auto;margin:0 0 22px -6px}
+.hero h1{color:var(--wine)}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--ink)}
+.hero .lead{margin:20px 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.rating{display:flex;align-items:center;gap:12px;margin-top:28px;font-size:14px;color:var(--muted)}
+.rating strong{font-family:"Cormorant Garamond",serif;font-size:34px;color:var(--wine);line-height:1}
+.stars{color:var(--gold);letter-spacing:2px;font-size:15px}
+.arch{position:relative;aspect-ratio:4/5;border-radius:50% 50% 18px 18px/34% 34% 18px 18px;overflow:hidden;background:linear-gradient(160deg,#EADFD3,#D9C7B6);box-shadow:0 30px 60px -30px rgba(92,21,40,.45)}
+.arch img{width:100%;height:100%;object-fit:cover}
+.arch::after{content:"";position:absolute;inset:10px;border:1px solid rgba(255,255,255,.55);border-radius:inherit;pointer-events:none}
+.tag{position:absolute;left:-14px;bottom:28px;background:var(--wine);color:#fff;padding:14px 18px;border-radius:14px;font-size:14px;line-height:1.35;box-shadow:0 14px 30px -12px rgba(0,0,0,.35)}
+.tag b{display:block;font-family:"Cormorant Garamond",serif;font-size:24px}
+.ph{background:linear-gradient(160deg,#EADFD3,#CDB59F)}
+.ph img{opacity:0}
+
+/* promo */
+.promo{background:var(--wine);color:#fff}
+.promo h2{color:#fff}
+.promo .kicker{color:#E7C89B}
+.promo .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:32px}
+.promo .date{font-family:"Cormorant Garamond",serif;font-size:26px;color:#E7C89B}
+.offers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.offer{border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:26px;background:rgba(255,255,255,.04)}
+.offer .big{font-family:"Cormorant Garamond",serif;font-size:52px;line-height:1;color:#F3DDBB;margin-bottom:10px}
+.offer p{color:rgba(255,255,255,.82);font-size:15px;margin:0}
+.note{font-size:13px;color:rgba(255,255,255,.6);margin-top:18px}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.about .pic{border-radius:18px;overflow:hidden;aspect-ratio:1}
+.about .pic img{width:100%;height:100%;object-fit:cover}
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:26px}
+.step{background:var(--cream);border-radius:14px;padding:16px 18px}
+.step b{display:block;color:var(--wine);font-size:15px;margin-bottom:2px}
+.step span{font-size:14px;color:var(--muted)}
+
+/* services */
+.services{background:var(--cream)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.svc{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;flex-direction:column;transition:.25s}
+.svc:hover{transform:translateY(-4px);box-shadow:0 20px 40px -26px rgba(92,21,40,.5)}
+.svc svg{width:44px;height:44px;margin-bottom:16px}
+.svc h3{color:var(--wine);margin-bottom:8px}
+.svc p{font-size:15px;color:var(--muted);flex:1}
+.svc a{font-size:14px;font-weight:600;color:var(--wine);text-decoration:none}
+.svc.wide{grid-column:span 2;background:var(--wine);color:#fff;border:0}
+.svc.wide h3{color:#fff}.svc.wide p{color:rgba(255,255,255,.82)}.svc.wide a{color:#F3DDBB}
+
+
+/* reviews */
+.reviews{background:var(--cream)}
+.rgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:32px}
+.rev{background:var(--paper);border-radius:18px;padding:26px;border:1px solid var(--line)}
+.rev q{display:block;font-family:"Cormorant Garamond",serif;font-size:22px;line-height:1.3;quotes:"“" "”";margin:8px 0 14px}
+.rev small{color:var(--muted)}
+
+/* contact */
+.contact .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(28px,5vw,64px)}
+.info{list-style:none;padding:0;margin:24px 0}
+.info li{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.info li span{color:var(--muted)}
+.info a{color:var(--wine);font-weight:600;text-decoration:none}
+.map{border-radius:18px;overflow:hidden;min-height:380px;background:var(--cream);border:1px solid var(--line)}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+.social{display:flex;flex-wrap:wrap;gap:10px}
+
+footer{background:var(--wine-d);color:rgba(255,255,255,.75);font-size:14px;padding:40px 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 24px}
+.foot-logo{width:110px;height:auto}
+.float{position:fixed;left:16px;right:16px;bottom:16px;z-index:30;display:none;gap:10px}
+.float .btn{flex:1;justify-content:center;box-shadow:0 12px 26px -10px rgba(0,0,0,.4)}
+.btn.ghost:hover{background:var(--wine)}
+
+.reveal{opacity:0;transform:translateY(18px);transition:.7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+@media(max-width:960px){.links{display:none}.grid,.rgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.svc.wide{grid-column:span 2}.offers{grid-template-columns:1fr}}
+@media(max-width:720px){
+  .hero .wrap,.about .wrap,.contact .wrap{grid-template-columns:1fr}
+  .arch{max-width:420px;margin:0 auto;width:100%}
+  .tag{left:8px}
+  .grid,.rgrid{grid-template-columns:1fr}.svc.wide{grid-column:auto}
+  .hcta{display:none}.float{display:flex}.lang{margin-left:auto}
+  footer{padding-bottom:92px}
+  .steps{grid-template-columns:1fr}
+  .info li{grid-template-columns:96px 1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Haxu Beauty House"><img src="images/logo-mark.png" alt="" width="200" height="136"><span><b>HAXU</b><small>Beauty House</small></span></a>
+    <nav class="links">
+      <a href="#ve-haxu" data-en="About">Về Haxu</a>
+      <a href="#dich-vu" data-en="Services">Dịch vụ</a>
+      <a href="#uu-dai" data-en="Offers">Ưu đãi</a>
+      <a href="#lien-he" data-en="Contact">Liên hệ</a>
+    </nav>
+    <button class="lang" id="lang" aria-label="Đổi ngôn ngữ">EN</button>
+    <div class="hcta"><a class="btn ghost" href="tel:0764999797" aria-label="Gọi 076 499 9797"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span data-en="Call">Gọi</span></a><a class="btn fill" href="https://zalo.me/0764999797" aria-label="Nhắn Zalo"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.2 7.5L3 21l1.9-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg><span>Zalo</span></a></div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="reveal">
+      <img class="hero-logo" src="images/logo-cutout.png" alt="" width="440" height="387">
+      <div class="kicker" data-en="Skin clinic · District 7, Ho Chi Minh City">Spa chăm sóc da · Quận 7, TP.HCM</div>
+      <h1><span data-en="Where beauty">Nơi vẻ đẹp</span><br><em data-en="is listened to">được lắng nghe</em></h1>
+      <p class="lead" data-en="Science-based skincare with a treatment plan built around your own skin. Facials, acne care, peels, laser hair removal and herbal hair washing.">Chăm sóc da khoa học, liệu trình được cá nhân hóa theo tình trạng da của riêng bạn. Facial, trị mụn, peel da, triệt lông và gội đầu dưỡng sinh.</p>
+      <div class="cta">
+        <a class="btn fill" href="https://zalo.me/0764999797"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.2 7.5L3 21l1.9-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg><span data-en="Message on Zalo">Nhắn Zalo</span></a>
+        <a class="btn ghost" href="tel:0764999797"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span data-en="Call 076 499 9797">Gọi 076 499 9797</span></a>
+      </div>
+      <div class="rating">
+        <strong>5,0</strong>
+        <div><div class="stars" aria-hidden="true">★★★★★</div><span data-en="293 reviews on Google">293 đánh giá trên Google</span></div>
+      </div>
+    </div>
+    <div class="reveal" style="position:relative">
+      <div class="arch"><img data-k="hero" alt="Quầy lễ tân Haxu Beauty House với logo trên tường"></div>
+      <div class="tag"><b data-en="New location">Cơ sở mới</b>168A Đường số 79, Quận 7</div>
+    </div>
+  </div>
+</section>
+
+<section class="promo band" id="uu-dai">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="kicker" data-en="Grand opening">Tưng bừng khai trương</div><h2 data-en="Opening offers at our new home">Ưu đãi khai trương cơ sở mới</h2></div>
+      <div class="date">24/11 – 06/12</div>
+    </div>
+    <div class="offers">
+      <div class="offer reveal"><div class="big">−15%</div><p data-en="On single services when you check in at the new spa via Story or Google Maps, plus a gift.">Cho dịch vụ lẻ khi check-in tại cơ sở mới qua Story hoặc Google Maps, kèm quà tặng.</p></div>
+      <div class="offer reveal"><div class="big">5 → 5,5tr</div><p data-en="Top up a 5 million VND card and spend 5.5 million, with a gift worth 310K.">Nạp thẻ 5 triệu, sử dụng 5,5 triệu, tặng kèm quà trị giá 310K.</p></div>
+      <div class="offer reveal"><div class="big">10 → 12tr</div><p data-en="Top up a 10 million VND card and spend 12 million, with gifts worth 1,045K.">Nạp thẻ 10 triệu, sử dụng 12 triệu, tặng kèm quà trị giá 1.045K.</p></div>
+    </div>
+    <p class="note" data-en="Offer details are confirmed at the spa. Message us on Zalo to book your slot.">Chi tiết ưu đãi áp dụng theo chương trình tại spa. Nhắn Zalo để giữ lịch.</p>
+  </div>
+</section>
+
+<section class="about band" id="ve-haxu">
+  <div class="wrap">
+    <div class="pic reveal"><img data-k="team" alt="Đội ngũ chuyên viên Haxu tại quầy lễ tân"></div>
+    <div class="reveal">
+      <div class="kicker">Every detail, with you in mind</div>
+      <h2 data-en="Beautiful skin starts with understanding">Làn da đẹp bắt đầu từ sự thấu hiểu</h2>
+      <p class="lead" style="margin-top:18px" data-en="We follow science-based skincare: analysing your skin in depth, personalising every treatment plan and offering the solution that fits your skin right now.">Haxu theo đuổi phương pháp chăm sóc da khoa học, tập trung vào phân tích da chuyên sâu, cá nhân hóa liệu trình và mang đến giải pháp phù hợp với tình trạng da của từng khách hàng.</p>
+      <p data-en="Each session is more than a service. It is time to unwind, to share, and to care for yourself. With modern technology, expertise and genuine care, Haxu wants to be the partner you trust on your skin journey.">Tại Haxu, mỗi buổi chăm da không chỉ là một dịch vụ, mà còn là khoảng thời gian để bạn thư giãn, sẻ chia và dành sự yêu thương cho bản thân. Bằng sự kết hợp giữa công nghệ hiện đại, chuyên môn và sự tận tâm, Haxu mong muốn trở thành người bạn đồng hành đáng tin cậy trên hành trình giữ làn da khỏe đẹp theo thời gian.</p>
+      <div class="steps">
+        <div class="step"><b data-en="Skin analysis">Soi & phân tích da</b><span data-en="We look before we treat">Hiểu da trước khi làm</span></div>
+        <div class="step"><b data-en="Personal plan">Cá nhân hóa liệu trình</b><span data-en="Built for your skin, not a template">Theo da bạn, không theo khuôn</span></div>
+        <div class="step"><b data-en="Modern technology">Công nghệ hiện đại</b><span data-en="Clean, gentle, effective">Sạch, êm, hiệu quả</span></div>
+        <div class="step"><b data-en="Home-care advice">Hướng dẫn chăm sóc tại nhà</b><span data-en="So results last">Để kết quả bền lâu</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services band" id="dich-vu">
+  <div class="wrap">
+    <div class="kicker" data-en="Services">Dịch vụ</div>
+    <h2 data-en="Facial · Laser hair removal · Hair washing">Facial · Triệt lông · Gội đầu dưỡng sinh</h2>
+    <div class="grid" id="svc"></div>
+  </div>
+</section>
+
+
+<section class="reviews band" id="danh-gia">
+  <div class="wrap">
+    <div class="kicker" data-en="Reviews">Đánh giá</div>
+    <h2 data-en="5.0 on Google from 293 reviews">5,0 trên Google từ 293 đánh giá</h2>
+    <div class="rgrid">
+      <div class="rev reveal"><div class="stars">★★★★★</div><q>Loved my facial here. Very accommodating support in English, thorough but gentle needle extraction, great prices, tailored service.</q><small data-en="Google review">Khách hàng trên Google</small></div>
+      <div class="rev reveal"><div class="stars">★★★★★</div><q>Highly recommended for foreign customers due to their excellent customer service.</q><small data-en="Google review">Khách hàng trên Google</small></div>
+      <div class="rev reveal"><div class="stars">★★★★★</div><q>The place is very neat, staff is very nice and professional. It was also very relaxing.</q><small data-en="Google review">Khách hàng trên Google</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact band" id="lien-he">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker" data-en="Visit us">Ghé Haxu</div>
+      <h2 data-en="Book your first session">Đặt lịch buổi chăm da đầu tiên</h2>
+      <ul class="info">
+        <li><span data-en="Address">Địa chỉ</span><div>168A Đường số 79, P. Tân Hưng (Quận 7), TP.HCM</div></li>
+        <li><span>Hotline / Zalo</span><div><a href="tel:0764999797">076 499 9797</a></div></li>
+        <li><span data-en="Hours">Giờ mở cửa</span><div data-en="9:30 – 20:00, every day">9:30 – 20:00, tất cả các ngày</div></li>
+        <li><span data-en="Services">Dịch vụ</span><div data-en="Facial · Acne care · Peel · Laser hair removal · Hair washing">Facial · Trị mụn · Peel da · Triệt lông · Gội đầu</div></li>
+      </ul>
+      <div class="cta">
+        <a class="btn fill" href="tel:0764999797"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span data-en="Call 076 499 9797">Gọi 076 499 9797</span></a>
+        <a class="btn ghost" href="https://zalo.me/0764999797"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.2 7.5L3 21l1.9-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg><span data-en="Message on Zalo">Nhắn Zalo</span></a>
+        <a class="btn ghost" href="https://maps.google.com/?q=Haxu+Beauty+House+168A+%C4%90%C6%B0%E1%BB%9Dng+s%E1%BB%91+79+T%C3%A2n+H%C6%B0ng+Qu%E1%BA%ADn+7" data-en="Directions">Chỉ đường</a>
+      </div>
+      <div class="social" style="margin-top:18px">
+        <a class="btn ghost" href="https://www.facebook.com/people/Haxu-Beauty-House/61565491328441/">Facebook</a>
+        <a class="btn ghost" href="https://www.instagram.com/haxu_beauty_clinic/">Instagram</a>
+        <a class="btn ghost" href="https://www.tiktok.com/@haxubeautyy">TikTok</a>
+      </div>
+    </div>
+    <div class="map reveal">
+      <iframe title="Bản đồ Haxu Beauty House" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Haxu+Beauty+House,+168A+%C4%90%C6%B0%E1%BB%9Dng+s%E1%BB%91+79,+T%C3%A2n+H%C6%B0ng,+H%E1%BB%93+Ch%C3%AD+Minh&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img class="foot-logo" src="images/logo-light.png" alt="Haxu Beauty House" width="440" height="387">
+    <span>© 2026 Haxu Beauty House · 168A Đường số 79, Quận 7 · 076 499 9797</span>
+    <span data-en="Demo website design">Bản thiết kế website demo</span>
+  </div>
+</footer>
+
+<div class="float"><a class="btn ghost" href="tel:0764999797"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span data-en="Call">Gọi</span></a><a class="btn fill" href="https://zalo.me/0764999797"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.2 7.5L3 21l1.9-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg><span>Zalo</span></a></div>
+
+<script>
+{
+const IMG = {hero:'images/le-tan.jpg',team:'images/doi-ngu.jpg'};
+
+const ICON = {
+  leaf:'<svg viewBox="0 0 44 44" fill="none" stroke="#7A1F35" stroke-width="1.5"><circle cx="22" cy="22" r="20" stroke="#B08A57"/><path d="M14 28c0-8 6-14 16-14 0 10-6 16-14 16"/><path d="M14 30l9-9"/></svg>',
+  drop:'<svg viewBox="0 0 44 44" fill="none" stroke="#7A1F35" stroke-width="1.5"><circle cx="22" cy="22" r="20" stroke="#B08A57"/><path d="M22 12c5 7 8 11 8 15a8 8 0 0 1-16 0c0-4 3-8 8-15z"/></svg>',
+  spark:'<svg viewBox="0 0 44 44" fill="none" stroke="#7A1F35" stroke-width="1.5"><circle cx="22" cy="22" r="20" stroke="#B08A57"/><path d="M22 11v22M11 22h22M15 15l14 14M29 15L15 29"/></svg>',
+  ray:'<svg viewBox="0 0 44 44" fill="none" stroke="#7A1F35" stroke-width="1.5"><circle cx="22" cy="22" r="20" stroke="#B08A57"/><circle cx="22" cy="22" r="5"/><path d="M22 10v4M22 30v4M10 22h4M30 22h4"/></svg>',
+  wave:'<svg viewBox="0 0 44 44" fill="none" stroke="#F3DDBB" stroke-width="1.5"><circle cx="22" cy="22" r="20" stroke="#F3DDBB"/><path d="M12 19c3-3 5-3 8 0s5 3 8 0 4-3 4-3M12 26c3-3 5-3 8 0s5 3 8 0 4-3 4-3"/></svg>'
+};
+const SVC = [
+  {i:'leaf', vi:['Facial chuyên sâu','Làm sạch sâu, cấp ẩm và phục hồi da theo liệu trình riêng sau khi soi da.'], en:['Signature facial','Deep cleansing, hydration and recovery, tailored after a skin analysis.']},
+  {i:'drop', vi:['Trị mụn chuẩn y khoa','Lấy nhân mụn sạch, nhẹ tay, dụng cụ vô trùng, hạn chế thâm và viêm sau nặn.'], en:['Medical-grade acne care','Clean, gentle extraction with sterile tools to limit redness and marks.']},
+  {i:'spark', vi:['Peel da','Tái tạo bề mặt da, cải thiện thâm, lỗ chân lông và da xỉn màu.'], en:['Skin peel','Resurfaces the skin to soften marks, refine pores and brighten tone.']},
+  {i:'ray', vi:['Triệt lông công nghệ cao','Triệt lông êm, nhanh; giường sạch, có tấm lót dùng một lần cho từng khách.'], en:['Laser hair removal','Gentle, quick treatments on clean beds with single-use covers.']},
+  {i:'wave', wide:1, vi:['Gội đầu dưỡng sinh','Gội thảo dược kết hợp massage đầu, cổ, vai gáy. Thư giãn sau một ngày dài và để tóc mềm, thơm lâu.'], en:['Herbal hair washing','Herbal wash with head, neck and shoulder massage. Unwind after a long day, leave with soft, fragrant hair.']}
+];
+
+let lang = 'vi';
+const svcEl = document.getElementById('svc');
+function render(){
+  svcEl.innerHTML = SVC.map(s=>{const t=s[lang];return `<div class="svc reveal in${s.wide?' wide':''}">${ICON[s.i]}<h3>${t[0]}</h3><p>${t[1]}</p><a href="https://zalo.me/0764999797">${lang=='vi'?'Tư vấn & đặt lịch →':'Ask & book →'}</a></div>`}).join('');
+}
+function loadImgs(root){
+  root.querySelectorAll('img[data-k]').forEach(img=>{ const src=IMG[img.dataset.k]; if(src) img.src=src; });
+}
+render(); loadImgs(document.querySelector('.hero')); loadImgs(document.querySelector('.about'));
+
+// language toggle
+const vi = new Map();
+document.querySelectorAll('[data-en]').forEach(el=>vi.set(el, el.textContent));
+document.getElementById('lang').addEventListener('click', e=>{
+  lang = lang=='vi' ? 'en' : 'vi';
+  document.documentElement.lang = lang;
+  e.currentTarget.textContent = lang=='vi' ? 'EN' : 'VI';
+  vi.forEach((v,el)=>{ el.textContent = lang=='vi' ? v : el.dataset.en; });
+  render();
+});
+
+
+// reveal on scroll
+const io = new IntersectionObserver(es=>es.forEach(x=>{ if(x.isIntersecting){ x.target.classList.add('in'); io.unobserve(x.target); } }), {threshold:.12});
+document.querySelectorAll('.reveal:not(.in)').forEach(el=>io.observe(el));
+}
+</script>
+</body>
+</html>
